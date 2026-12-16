@@ -79,6 +79,7 @@ a{color:inherit}
 /* ---------- etichetta NEWSLETTER #NN: sans serif bold, sempre uguale ---------- */
 .label{font-family:var(--sans);font-weight:700;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:var(--navy);margin:0 0 .55em}
 .label b{color:var(--cyan)}
+.label__d{color:var(--muted);font-weight:600;letter-spacing:.06em}
 
 /* ---------- home: ultima puntata ---------- */
 .lead a,.card a,.row{display:block;text-decoration:none;color:inherit}

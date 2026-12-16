@@ -83,7 +83,7 @@
       marks.sort(function(x,y){return x[0]-y[0];});
       var o='',i=0;marks.forEach(function(m){if(m[0]<i)return;o+=s.slice(i,m[0])+'<mark>'+s.slice(m[0],m[1])+'</mark>';i=m[1];});
       s=o+s.slice(i);
-      return '<li><a class="row" href="../'+r.p.u+'"><img src="../'+r.p.i+'" width="640" height="360" alt="" loading="lazy"><div><p class="label">NewsLetter <b>#'+r.p.n+'</b></p><h2 class="row__t">'+esc(r.p.t)+'</h2>'+(r.p.s?'<p class="row__s">'+esc(r.p.s)+'</p>':'')+(s?'<p class="row__x">'+s+'</p>':'')+'</div></a></li>';
+      return '<li><a class="row" href="../'+r.p.u+'"><img src="../'+r.p.i+'" width="640" height="360" alt="" loading="lazy"><div><p class="label">NewsLetter <b>#'+r.p.n+'</b>'+(r.p.d?' <span class="label__d">· <time datetime="'+r.p.d+'">'+esc(r.p.dt)+'</time></span>':'')+'</p><h2 class="row__t">'+esc(r.p.t)+'</h2>'+(r.p.s?'<p class="row__s">'+esc(r.p.s)+'</p>':'')+(s?'<p class="row__x">'+s+'</p>':'')+'</div></a></li>';
     }).join('');
   }).catch(function(){esito.textContent='La ricerca non è disponibile in questo momento.';});
 })();
