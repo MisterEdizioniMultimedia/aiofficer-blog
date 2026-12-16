@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /strumenti/
 
 Sitemap: https://www.aiofficer.blog/sitemap.xml

@@ -1,0 +1,34 @@
+name: Aggiorna sitemap
+
+# A ogni pubblicazione sul ramo main rigenera sitemap.xml dalle cartelle in puntate/
+# e, se è cambiata, la salva con un commit.
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - sitemap.xml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sitemap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Rigenera sitemap.xml
+        run: python3 strumenti/sitemap.py
+      - name: Salva se cambiata
+        run: |
+          if git diff --quiet -- sitemap.xml; then
+            echo "sitemap.xml già aggiornata"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add sitemap.xml
+            git commit -m "Aggiorna sitemap.xml"
+            git push
+          fi

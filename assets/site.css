@@ -161,3 +161,12 @@ footer{border-top:4px solid var(--cyan);padding:22px var(--gutter) 30px;text-ali
 footer a{text-decoration:none;border-bottom:1px solid var(--line)}
 footer a:hover{color:var(--navy);border-bottom-color:var(--navy)}
 .sep2{padding:0 .6em;color:var(--cyan)}
+
+/* Iscrizione alla NewsLetter e riquadro del libro */
+.iscriviti{margin-top:2.4em;padding:1.4em 1.4em 1.6em;background:var(--cyan20);border-top:4px solid var(--cyan)}
+.iscriviti__h{font-family:var(--sans);font-weight:700;font-size:1.15rem;color:var(--navy);margin:0 0 .4em}
+.iscriviti p{margin:0 0 1em;font-size:.95em;line-height:1.45}
+.iscriviti__f{display:block;width:100%;max-width:480px;height:320px;border:1px solid var(--line);background:#fff}
+.side__book p{font-size:.92rem}
+.side__book .pill+.pill{margin-left:.4em}
+@media (max-width:560px){.iscriviti__f{height:390px}}
