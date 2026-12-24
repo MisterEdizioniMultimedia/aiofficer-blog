@@ -1,0 +1,11 @@
+Questo è un estratto audio della puntata 54 di AI Officer, Interferenze semantiche sull’AI nella Comunicazione Pubblica, letto da una voce sintetica generata con ElevenLabs. Il testo è di Martin Enrico Iglesias. La puntata integrale, con le fonti, è su Substack e su LinkedIn.
+
+Le WCAG, che cosa sono?
+
+Un servizio digitale è accessibile quando chiunque riesce a usarlo, comprese le persone con disabilità. Chi non vede si fa leggere la pagina da un programma, il lettore di schermo; chi non sente segue un video con i sottotitoli; chi non può usare il mouse si muove con la tastiera. L’immagine più semplice è la rampa accanto ai gradini di un edificio pubblico: nasce per la carrozzina, e la usano anche il genitore con il passeggino e il fattorino con il carrello. Nell’Unione europea riguarda circa 90 milioni di persone, un adulto su quattro.
+
+Le regole del mestiere si chiamano WCAG, le linee guida del W3C per l’accessibilità dei contenuti web, e poggiano su quattro principi. Un contenuto deve essere percepibile: un’immagine ha una descrizione testuale, un video ha i sottotitoli. Deve essere utilizzabile: ogni funzione si raggiunge anche dalla tastiera. Deve essere comprensibile: il linguaggio è chiaro. Deve essere robusto: le tecnologie assistive lo interpretano correttamente.
+
+L’accessibilità è un terreno naturale per l’incarico di AI Officer, affidato a un team in cui la competenza tecnico-informatica e quella informativa e comunicativa lavorano insieme. La componente comunicativa scrive in linguaggio chiaro, controlla le descrizioni delle immagini e i sottotitoli generati in automatico prima che escano con il logo dell’ente, sceglie colori leggibili, pubblica documenti che un lettore di schermo riesce a leggere.
+
+Fine dell’estratto. La puntata integrale, con la galassia delle normative e tutte le fonti, è su Substack e su LinkedIn.

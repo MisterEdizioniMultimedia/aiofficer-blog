@@ -170,3 +170,15 @@ footer a:hover{color:var(--navy);border-bottom-color:var(--navy)}
 .side__book p{font-size:.92rem}
 .side__book .pill+.pill{margin-left:.4em}
 @media (max-width:560px){.iscriviti__f{height:390px}}
+
+/* Estratto audio: segnale accanto alla data e lettore in testa alla puntata */
+.ico{flex:none;display:inline-block;vertical-align:-.15em}
+.label__a{display:inline-flex;align-items:center;gap:.4em;margin-left:.5em;padding:.18em .7em;border-radius:999px;background:var(--navy);color:#fff;font-size:.95em;letter-spacing:.05em;line-height:1.3;white-space:nowrap}
+.ascolta{margin:0 0 1.6em;padding:1.1em 1.3em 1.2em;background:var(--cyan20);border-top:4px solid var(--cyan)}
+.ascolta__h{display:flex;align-items:center;flex-wrap:wrap;gap:.45em;font-family:var(--sans);font-weight:700;font-size:1.15rem;line-height:1.25;color:var(--navy);margin:0 0 .7em}
+.ascolta__h .ico{width:1.3em;height:1.3em}
+.ascolta__d{font-weight:600;color:var(--muted)}
+.ascolta__f{display:block;width:100%}
+.ascolta__n{font-family:var(--sans);font-size:.9rem;line-height:1.4;color:#3d4750;margin:.8em 0 .5em}
+.ascolta summary{font-family:var(--sans);font-weight:600;font-size:.95rem;color:var(--navy);cursor:pointer}
+.ascolta details p{font-size:.95em;line-height:1.5;margin:.8em 0 0}

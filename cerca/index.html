@@ -83,7 +83,7 @@
       marks.sort(function(x,y){return x[0]-y[0];});
       var o='',i=0;marks.forEach(function(m){if(m[0]<i)return;o+=s.slice(i,m[0])+'<mark>'+s.slice(m[0],m[1])+'</mark>';i=m[1];});
       s=o+s.slice(i);
-      return '<li><a class="row" href="../'+r.p.u+'"><img src="../'+r.p.i+'" width="640" height="360" alt="" loading="lazy"><div><p class="label">NewsLetter <b>#'+r.p.n+'</b>'+(r.p.d?' <span class="label__d">· <time datetime="'+r.p.d+'">'+esc(r.p.dt)+'</time></span>':'')+'</p><h2 class="row__t">'+esc(r.p.t)+'</h2>'+(r.p.s?'<p class="row__s">'+esc(r.p.s)+'</p>':'')+(s?'<p class="row__x">'+s+'</p>':'')+'</div></a></li>';
+      return '<li><a class="row" href="../'+r.p.u+'"><img src="../'+r.p.i+'" width="640" height="360" alt="" loading="lazy"><div><p class="label">NewsLetter <b>#'+r.p.n+'</b>'+(r.p.d?' <span class="label__d">· <time datetime="'+r.p.d+'">'+esc(r.p.dt)+'</time></span>':'')+(r.p.a?' <span class="label__a"><svg class="ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 9v6h4l5 5V4L7 9H3z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.2 5.8a9 9 0 0 1 0 12.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="sr">Con estratto audio, durata </span>Audio '+esc(r.p.a)+'</span>':'')+'</p><h2 class="row__t">'+esc(r.p.t)+'</h2>'+(r.p.s?'<p class="row__s">'+esc(r.p.s)+'</p>':'')+(s?'<p class="row__x">'+s+'</p>':'')+'</div></a></li>';
     }).join('');
   }).catch(function(){esito.textContent='La ricerca non è disponibile in questo momento.';});
 })();
